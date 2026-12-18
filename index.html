@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kalingga Syafa Nagita — Graphic Designer &amp; Web Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Kalingga Syafa Nagita, a graphic designer and Information Technology Education student at Universitas Brawijaya. Posters, social media feeds, UI/UX and simple websites. Open for freelance and part-time work."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Kalingga Syafa Nagita — Graphic Designer &amp; Web Developer"
+    />
+    <meta
+      property="og:description"
+      content="Posters, feeds, UI/UX and simple websites. Open for freelance and part-time work."
+    />
+    <meta property="og:image" content="https://portfolio-kalingga.vercel.app/foto.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">
+          <b>Kalingga</b>
+          <span class="brand-tag">Design · Web</span>
+        </a>
+        <div class="nav-links">
+          <a href="#design">Design</a>
+          <a href="#projects">Web</a>
+          <a href="#skills">Skills</a>
+          <a href="#achievements">Awards</a>
+          <a href="#exp">Experience</a>
+          <a href="#hire">Hire me</a>
+          <button
+            class="btn icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle color theme"
+            title="Toggle light/dark theme"
+          >
+            🌓
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            🎓 5th-Sem IT Education · FILKOM UB · Open for Freelance &amp; Part-Time
+          </div>
+          <h1>Hi, I’m Kalingga. I make designs that look fun.</h1>
+          <p class="lead">
+            <strong>Graphic designer</strong> for posters, Instagram feeds and stories, banners, and
+            <strong>UI/UX</strong>. I can also build simple websites with
+            <strong>Laravel &amp; Node.js</strong>. Student at Universitas Brawijaya.
+          </p>
+
+          <div class="stats-row" aria-label="Key highlights">
+            <div class="stat-pill"><b>50+</b><span>Designs Made</span></div>
+            <div class="stat-pill"><b>4+</b><span>Web Apps Built</span></div>
+            <div class="stat-pill"><b>Top 10</b><span>National LKTIN</span></div>
+            <div class="stat-pill"><b>Best</b><span>Portfolio Web Dev ’25</span></div>
+          </div>
+          <div class="row">
+            <a class="btn go" href="#design">See my designs</a>
+            <a class="btn" href="#hire">Order a design</a>
+            <a
+              class="btn"
+              href="https://drive.google.com/file/d/1zijyg7yGUWJJhSwE92t9q8GcmL2lyrGM/view?usp=sharing"
+              target="_blank"
+              rel="noopener"
+              >Download CV</a
+            >
+          </div>
+        </div>
+
+        <div class="face">
+          <div class="portrait-ring">
+            <!-- FOTO: potret dirimu, kotak minimal 800x800, nama file foto.png (taruh sejajar index.html) -->
+            <img src="foto.png" alt="Kalingga Syafa Nagita" />
+          </div>
+          <span class="stk" style="left: -4%; top: 6%; background: var(--sun); rotate: -7deg"
+            >Laravel &amp; Node.js</span
+          >
+          <span class="stk" style="right: -2%; top: 2%; background: var(--mint); rotate: 6deg"
+            >Poster &amp; Feeds</span
+          >
+          <span class="stk" style="left: 0%; bottom: 10%; background: var(--pink); rotate: 5deg"
+            >UI/UX &amp; Figma</span
+          >
+          <span class="stk" style="right: 2%; bottom: 4%; background: #fff; rotate: -5deg"
+            >drag me ☺</span
+          >
+        </div>
+      </section>
+
+      <section id="design">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">UI/UX · Branding · Social Media</span>
+            <h2>Creative &amp; Visual Design</h2>
+            <p class="sec-desc">
+              Mobile prototypes, competition posters, event feeds, and brand kits created across
+              national contests and student organizations.
+            </p>
+          </div>
+          <div class="row" style="margin-top: 0">
+            <button class="btn" id="gacha" type="button">🎲 Surprise me</button>
+          </div>
+        </div>
+        <div class="row" id="filters" role="group" aria-label="Filter design gallery"></div>
+        <p class="gallery-meta" id="gallery-meta"></p>
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <section id="projects">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Web · Back-End · Game</span>
+            <h2>Web &amp; Coding Projects</h2>
+            <p class="sec-desc">
+              Mostly course assignments, plus a competition entry and my own portfolio site. I note
+              my role in each one. Click a card for details.
+            </p>
+          </div>
+        </div>
+        <div
+          class="row"
+          id="tech-filters"
+          role="group"
+          aria-label="Filter technical projects"
+        ></div>
+        <div class="tech-grid" id="tech-grid"></div>
+      </section>
+
+      <section id="skills">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Stack &amp; Background</span>
+            <h2>Technical &amp; Creative Skills</h2>
+            <p class="sec-desc">
+              From visual design to back-end code: the tools I use and what I’m still learning.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+
+        <div class="sub-panels">
+          <div class="panel-card">
+            <h3>Soft Skills &amp; Languages</h3>
+            <div class="chip-list">
+              <span class="tag-pill">Leadership</span>
+              <span class="tag-pill">Teamwork</span>
+              <span class="tag-pill">Problem Solving</span>
+              <span class="tag-pill">Time Management</span>
+              <span class="tag-pill accent">Indonesian (Native)</span>
+              <span class="tag-pill accent">English (Intermediate)</span>
+            </div>
+            <h3 style="margin-top: 22px">Design Suite</h3>
+            <div class="tools">
+              <img src="Group 15.png" alt="Photoshop" title="Adobe Photoshop" />
+              <img src="Group 16.png" alt="Figma" title="Figma" />
+              <img src="Group 129.png" alt="Illustrator" title="Adobe Illustrator" />
+              <img src="Group 14.png" alt="Canva" title="Canva" />
+              <img src="Group 17.png" alt="ibis Paint" title="ibis Paint" />
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>Education</h3>
+            <div id="edu-list" class="edu-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Competitions &amp; Recognition</span>
+            <h2>Awards &amp; Honors</h2>
+          </div>
+        </div>
+        <div class="awards-grid" id="awards-grid"></div>
+      </section>
+
+      <section id="exp">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Leadership &amp; Committees</span>
+            <h2>Organizational Experience</h2>
+          </div>
+          <div class="row" id="exp-filters" style="margin-top: 0"></div>
+        </div>
+        <div id="xp"></div>
+        <div class="row">
+          <button class="btn" id="more" type="button">Show all</button>
+        </div>
+      </section>
+
+      <section id="hire">
+        <div class="box hire-box">
+          <span class="sec-kicker">Let’s Work Together</span>
+          <h2>What can I make for you?</h2>
+          <p class="sec-desc">
+            Pick what you need below and jump straight to WhatsApp or Email with a pre-filled
+            message.
+          </p>
+          <div class="steps">
+            <div class="step">
+              <b>1. Tell me</b><span>What you need, who it’s for, and your deadline.</span>
+            </div>
+            <div class="step">
+              <b>2. I draft</b><span>I send a first design for you to react to.</span>
+            </div>
+            <div class="step">
+              <b>3. We polish</b><span>We revise together, then I send the final files.</span>
+            </div>
+          </div>
+          <div class="row" id="needs"></div>
+          <div class="row">
+            <a class="btn go" id="wa" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn" id="email-cta">Send Email</a>
+            <a
+              class="btn"
+              href="https://linkedin.com/in/kalingga-syafa/"
+              target="_blank"
+              rel="noopener"
+              >Connect on LinkedIn</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span>© <span id="year"></span> Kalingga Syafa Nagita · Malang, Indonesia</span>
+        <div class="footer-links">
+          <a href="mailto:kalinggasyafan@gmail.com">Email</a> ·
+          <a href="https://linkedin.com/in/kalingga-syafa/" target="_blank" rel="noopener"
+            >LinkedIn</a
+          >
+          ·
+          <a href="https://instagram.com/klnggasn_" target="_blank" rel="noopener">Instagram</a> ·
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="box"></dialog>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
