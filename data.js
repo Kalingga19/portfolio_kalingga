@@ -25,12 +25,7 @@ const TECH_PROJECTS = [
       "Designed the product logo and packaging for the sustainable business proposal.",
       "Semifinalist, June – September 2025.",
     ],
-    // FOTO: screenshot halaman utama website DEFINE (tampilan laptop, 1280x720). Simpan di images/web/define.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo website (hanya kalau boleh publik)
-    github: "",
-    // LINK Demo: URL website kalau masih online
-    demo: "",
+    image: "images/web/drakes.png",
   },
   {
     id: "this-portfolio",
@@ -50,11 +45,7 @@ const TECH_PROJECTS = [
       "All projects and experience live in one data file, so adding new work is quick.",
       "Light and dark theme, and works on phones.",
     ],
-    // FOTO: screenshot bagian atas web ini (hero + judul). Simpan di images/web/portfolio.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo web ini (opsional)
-    github: "",
-    // LINK Demo: alamat web ini
+    image: "images/web/porto.png",
     demo: "https://portfolio-kalingga.vercel.app",
   },
   {
@@ -85,12 +76,9 @@ const TECH_PROJECTS = [
       "Built automatic daily, per-subject, and monthly attendance calculations with automated alerts when attendance drops below 80%.",
       "Wrote dozens of automated test scenarios for the attendance backend and coordinated shared GitHub branch & pull request workflows.",
     ],
-    // FOTO: screenshot tampilan absensi atau hasil API di Postman (blur data siswa). Simpan di images/web/smanti.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo tim (hanya kalau public)
-    github: "",
-    // LINK Demo: kosongkan
-    demo: "",
+    image: "images/web/smanti.png",
+    github: "https://github.com/Hezkiel09/lms-sma3-malang/tree/development",
+    demo: "https://youtu.be/UuHf6Se0L7U?si=OynF3-6HDEVl1VAh",
   },
   {
     id: "psik-filkom",
@@ -111,11 +99,8 @@ const TECH_PROJECTS = [
       "Designed a structured workflow for submitting, validating, managing, and tracking publication status.",
       "Developed the system’s back-end with Laravel and MySQL alongside Tailwind CSS, Vite, and Cypress.",
     ],
-    // FOTO: screenshot alur submit/validasi konten atau dashboard admin. Simpan di images/web/psik.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo (hanya kalau public)
-    github: "",
-    // LINK Demo: kosongkan
+    image: "images/web/psik.png",
+    github: "https://github.com/Kalingga19/sistem-publikasi-psik-filkom",
     demo: "",
   },
   {
@@ -136,11 +121,8 @@ const TECH_PROJECTS = [
       "Built end-to-end features for attendance photo upload, leave requests, automated attendance recaps, and duty schedule management.",
       "Designed to replace ad-hoc manual attendance tracking via WhatsApp with a centralized Laravel 12 + MySQL web workflow.",
     ],
-    // FOTO: screenshot halaman absen atau rekap (blur nama orang). Simpan di images/web/kbmdsi.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo (hanya kalau public)
-    github: "",
-    // LINK Demo: kosongkan
+    image: "images/web/kbm.png",
+    github: "https://github.com/muzakiiksar2/sistem-absensi",
     demo: "",
   },
   {
@@ -161,16 +143,13 @@ const TECH_PROJECTS = [
       "Implemented user authentication using Laravel Breeze alongside product and store management.",
       "Built transaction processing, an in-app wallet system, and Virtual Account payment workflows in Laravel 12 & MySQL.",
     ],
-    // FOTO: screenshot halaman produk atau checkout. Simpan di images/web/fashion.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo (hanya kalau public)
-    github: "",
-    // LINK Demo: kosongkan
+    image: "images/web/ecommerce.png",
+    github: "https://github.com/Kalingga19/E-Commerce-PEMWEB-UAP-2025-10",
     demo: "",
   },
   {
     id: "netquest-game",
-    title: "NetQuest: A Data Packet’s Journey",
+    title: "NetRunner: A Data Packet’s Journey",
     subtitle: "Multimedia, Game & Mobile Learning · Final Project",
     category: "game",
     badge: "🎓 Course project",
@@ -186,12 +165,8 @@ const TECH_PROJECTS = [
       "Designed core gameplay loops, levels, NPC dialogues, and knowledge-check quizzes around TCP/IP concepts.",
       "Built and packaged as an interactive 2D platformer in Construct 2 for the Multimedia, Game, and Mobile-Based Learning Systems course.",
     ],
-    // FOTO: screenshot gameplay satu level. Simpan di images/web/netquest.png lalu tulis path-nya (kosong = ilustrasi otomatis).
-    image: "",
-    // LINK GitHub: repo atau kosongkan
-    github: "",
-    // LINK Demo: link game kalau di-upload, misalnya itch.io
-    demo: "",
+    image: "images/web/netrun.png",
+    demo: "https://kalingga19.itch.io/netrunner-education-networking-game",
   },
 ];
 
